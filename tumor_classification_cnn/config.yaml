@@ -1,1 +1,5 @@
-# config.yaml
+train_dir: "./data/train"
+labels_csv: "./data/train_labels.csv"
+batch_size: 64
+epochs: 10
+learning_rate: 0.0001

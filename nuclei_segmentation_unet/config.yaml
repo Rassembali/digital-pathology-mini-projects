@@ -1,1 +1,5 @@
-# config.yaml
+base_path: "./data"
+batch_size: 8
+epochs: 10
+learning_rate: 0.001
+image_size: 128
